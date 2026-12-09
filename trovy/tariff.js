@@ -3,6 +3,7 @@
 // Verzia: 2026.06.01b (M1.5 + M2 dokončené — § 13 multipliery, § 12 ods. 7 opatrovník,
 //          § 14 ods. 7 dohoda o vine a treste, § 11 ods. 3/4 Ústavný/správne/sociálne,
 //          § 10 ods. 8/9 osobitné tarifné hodnoty)
+// 2026.12.09: doplnený výpočtový základ na rok 2027 (1 659 €; List advokátom 2027, SAK).
 // 2026.10.20: DPH podľa dátumu úkonu (19 % / 20 % / 23 %), prechodné položky bez DPH,
 //          zníženie podľa § 13 ods. 1 bez stropu 50 %, úkony vo výkone rozhodnutia/exekúcii
 //          (§ 13a ods. 2 písm. c)) — overené slov-lex 2026-10-20.
@@ -20,11 +21,11 @@
 
 export const TARIFF = {
   meta: {
-    version: "2026.10.20",
+    version: "2026.12.09",
     legal_basis: "Vyhláška MS SR č. 655/2004 Z.z. v znení neskorších predpisov, účinné znenie po novele 391/2023 Z.z. od 2024-01-01",
     effective_from: "2024-01-01",
-    last_verified: "2026-10-20",
-    verification_source: "zakonypreludi.sk konsolidované znenie (§10-§17, doslovný prepis) + najpravo.sk VZ scrape. POZOR: slov-lex MCP vracia pri novelizovaných paragrafoch vyhlásené (2005) znenie — nepoužívať (viď 2026-06-01_m15-m2-rozsirenie-verification.md)."
+    last_verified: "2026-12-09",
+    verification_source: "zakonypreludi.sk konsolidované znenie (§10-§17, doslovný prepis) + najpravo.sk VZ scrape; VZ 2027 (1 659 €, PMZ 1. polrok 2026) podľa Listu advokátom 2027, SAK, 03.12.2026. POZOR: slov-lex MCP vracia pri novelizovaných paragrafoch vyhlásené (2005) znenie — nepoužívať (viď 2026-06-01_m15-m2-rozsirenie-verification.md)."
   },
 
   // Výpočtové základy podľa roku — §1 ods. 3 vyhlášky (CIVILNÝ / všeobecný VZ).
@@ -48,7 +49,7 @@ export const TARIFF = {
     "2009": 695.41, "2010": 721.40, "2011": 741, "2012": 763, "2013": 781,
     "2014": 804, "2015": 839, "2016": 858, "2017": 884, "2018": 921,
     "2019": 980, "2020": 1062, "2021": 1087, "2022": 1163, "2023": 1252,
-    "2024": 1373, "2025": 1484, "2026": 1586
+    "2024": 1373, "2025": 1484, "2026": 1586, "2027": 1659
   },
 
   parameters: {
