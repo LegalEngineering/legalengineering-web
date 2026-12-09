@@ -1,6 +1,6 @@
 {
-  "version": "2026.10.20",
+  "version": "2026.12.09",
   "tariff_effective_from": "2024-01-01",
-  "released": "2026-10-20",
-  "note": "DPH podľa dátumu úkonu (20 % do 31. 12. 2024, 23 % od 1. 1. 2025), prechodné položky bez DPH (§ 22 ods. 3 z. o DPH), zníženie podľa § 13 ods. 1 bez stropu 50 %, úkony vo výkone rozhodnutia / exekúcii (§ 13a ods. 2 písm. c))."
+  "released": "2026-12-09",
+  "note": "Doplnený výpočtový základ na rok 2027 (1 659 €). Predtým (2026.10.20): DPH podľa dátumu úkonu (20 % do 31. 12. 2024, 23 % od 1. 1. 2025), prechodné položky bez DPH (§ 22 ods. 3 z. o DPH), zníženie podľa § 13 ods. 1 bez stropu 50 %, úkony vo výkone rozhodnutia / exekúcii (§ 13a ods. 2 písm. c))."
 }
